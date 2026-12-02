@@ -1,0 +1,2105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>日系写真电影_写真风格电影推荐_日系影像作品解析</title>
+  <meta name="description" content="日系写真电影聚焦胶片质感与光影叙事，提供精选作品卡片、最新上线动态、分类筛选、深度解析与观影指南，适合摄影爱好者与日系影像影迷按图索骥。">
+  <meta name="keywords" content="日系摄影电影,胶片感电影,写真风格短片,日系影像作品,光影叙事电影">
+  <style>
+    :root {
+      --bg: #f7f4ef;
+      --surface: #ffffff;
+      --surface-alt: #efeae2;
+      --ink: #1e1b18;
+      --ink-soft: #4a4540;
+      --muted: #7a736b;
+      --line: #ddd5ca;
+      --accent: #b4553a;
+      --accent-soft: #f2e0d8;
+      --accent-deep: #8a3c27;
+      --gold: #c8a062;
+      --radius-s: 8px;
+      --radius-m: 14px;
+      --radius-l: 22px;
+      --shadow-s: 0 1px 3px rgba(30, 27, 24, 0.06);
+      --shadow-m: 0 8px 24px rgba(30, 27, 24, 0.08);
+      --font-body: "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      --font-serif: "Songti SC", "Noto Serif SC", "Times New Roman", serif;
+      --max-w: 1340px;
+      --ann-h: 38px;
+      --head-h: 64px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--ann-h) + var(--head-h) + 12px);
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      line-height: 1.3;
+      margin: 0 0 0.5em;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+      letter-spacing: 0.02em;
+    }
+
+    h2 {
+      font-size: clamp(1.35rem, 2.1vw, 1.7rem);
+    }
+
+    h3 {
+      font-size: 1.12rem;
+    }
+
+    p {
+      margin: 0 0 1em;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .announce {
+      background: var(--ink);
+      color: #efe9e1;
+      font-size: 0.82rem;
+      height: var(--ann-h);
+      display: flex;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 60;
+    }
+
+    .announce .wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      overflow: hidden;
+      white-space: nowrap;
+      width: 100%;
+    }
+
+    .announce .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex: none;
+      box-shadow: 0 0 0 3px rgba(200, 160, 98, 0.22);
+    }
+
+    .announce .ticker {
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .announce a {
+      color: #fff;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      flex: none;
+    }
+
+    .site-header {
+      position: sticky;
+      top: var(--ann-h);
+      z-index: 50;
+      background: rgba(247, 244, 239, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      height: var(--head-h);
+    }
+
+    .site-header .wrap {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+    }
+
+    .wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 3vw, 2.4rem);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      flex: none;
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+
+    .brand svg {
+      width: 28px;
+      height: 28px;
+      flex: none;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.2rem;
+      flex: 1;
+      min-width: 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .main-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .main-nav a {
+      font-size: 0.85rem;
+      padding: 0.4rem 0.7rem;
+      border-radius: 99px;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      transition: background 0.18s, color 0.18s;
+    }
+
+    .main-nav a:hover {
+      background: var(--surface-alt);
+      color: var(--ink);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex: none;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 0.2rem 0.3rem 0.2rem 0.85rem;
+    }
+
+    .search-box input {
+      border: none;
+      background: transparent;
+      font-size: 0.82rem;
+      width: 8.6rem;
+      padding: 0.32rem 0;
+      color: var(--ink);
+      font-family: inherit;
+    }
+
+    .search-box input:focus {
+      outline: none;
+    }
+
+    .search-box input::placeholder {
+      color: var(--muted);
+    }
+
+    .search-box button {
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex: none;
+    }
+
+    .search-box button svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      border: 1px solid transparent;
+      border-radius: 99px;
+      padding: 0.5rem 1.1rem;
+      font-size: 0.85rem;
+      font-family: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.18s, color 0.18s, border-color 0.18s;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-deep);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: var(--line);
+      color: var(--ink-soft);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background:
+        radial-gradient(ellipse 60% 80% at 88% 20%, rgba(180, 85, 58, 0.14), transparent 65%),
+        radial-gradient(ellipse 50% 60% at 6% 90%, rgba(200, 160, 98, 0.16), transparent 60%),
+        var(--bg);
+    }
+
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      align-items: center;
+      padding-top: clamp(2rem, 5vw, 3.6rem);
+      padding-bottom: clamp(2rem, 5vw, 3.6rem);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-deep);
+      background: var(--accent-soft);
+      border-radius: 99px;
+      padding: 0.28rem 0.85rem;
+      margin-bottom: 1.1rem;
+      font-weight: 600;
+    }
+
+    .hero p.lead {
+      font-size: 1rem;
+      color: var(--ink-soft);
+      max-width: 34em;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 1.4rem;
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: var(--radius-l);
+      overflow: hidden;
+      box-shadow: var(--shadow-m);
+      aspect-ratio: 4 / 3.1;
+      background: #2a2520;
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-visual .caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 1.4rem 1.2rem 1rem;
+      background: linear-gradient(to top, rgba(20, 17, 14, 0.82), transparent);
+      color: #f5efe6;
+      font-size: 0.78rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 0.5rem;
+    }
+
+    .hero-visual .caption strong {
+      font-family: var(--font-serif);
+      font-size: 1.02rem;
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+
+    .hero-visual .badge {
+      background: rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(4px);
+      padding: 0.2rem 0.6rem;
+      border-radius: 99px;
+      font-size: 0.7rem;
+      white-space: nowrap;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 176px minmax(0, 1fr) 252px;
+      gap: clamp(1.2rem, 2.4vw, 2.2rem);
+      padding-top: 2.4rem;
+      padding-bottom: 3rem;
+      align-items: start;
+    }
+
+    .channel-col {
+      position: sticky;
+      top: calc(var(--ann-h) + var(--head-h) + 16px);
+    }
+
+    .channel-col h2 {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-family: var(--font-body);
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+
+    .channel-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .channel-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding: 0.42rem 0.65rem;
+      border-radius: var(--radius-s);
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      transition: background 0.16s, color 0.16s;
+    }
+
+    .channel-list a:hover {
+      background: var(--surface);
+      color: var(--accent-deep);
+    }
+
+    .channel-list a .count {
+      font-size: 0.7rem;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border-radius: 99px;
+      padding: 0.05rem 0.42rem;
+    }
+
+    .channel-note {
+      margin-top: 1.4rem;
+      padding: 0.9rem 0.85rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      font-size: 0.76rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .channel-note strong {
+      display: block;
+      color: var(--ink);
+      font-size: 0.82rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .main-col {
+      min-width: 0;
+    }
+
+    .side-col {
+      position: sticky;
+      top: calc(var(--ann-h) + var(--head-h) + 16px);
+      display: flex;
+      flex-direction: column;
+      gap: 1.3rem;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      padding: 1.1rem 1.05rem;
+      box-shadow: var(--shadow-s);
+    }
+
+    .panel h3 {
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .panel h3::before {
+      content: "";
+      width: 3px;
+      height: 12px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    .side-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .side-list li {
+      display: flex;
+      gap: 0.6rem;
+      align-items: flex-start;
+      font-size: 0.82rem;
+      line-height: 1.5;
+    }
+
+    .side-list .idx {
+      font-family: var(--font-serif);
+      font-size: 0.82rem;
+      color: var(--accent);
+      font-weight: 700;
+      flex: none;
+      width: 1.15em;
+    }
+
+    .side-list a:hover {
+      color: var(--accent-deep);
+    }
+
+    .side-list .meta {
+      display: block;
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+
+    .update-stream li {
+      padding-bottom: 0.55rem;
+      border-bottom: 1px dashed var(--line);
+    }
+
+    .update-stream li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .update-stream time {
+      font-size: 0.68rem;
+      color: var(--muted);
+      display: block;
+      margin-top: 0.1rem;
+    }
+
+    .section {
+      margin-bottom: 2.6rem;
+      scroll-margin-top: calc(var(--ann-h) + var(--head-h) + 16px);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.1rem;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .section-head h2::before {
+      content: "";
+      width: 5px;
+      height: 1.1em;
+      background: var(--accent);
+      border-radius: 3px;
+      flex: none;
+    }
+
+    .section-head .more {
+      font-size: 0.8rem;
+      color: var(--accent-deep);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      white-space: nowrap;
+    }
+
+    .section-head .more:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .section-lead {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      max-width: 62em;
+      margin-bottom: 1.2rem;
+    }
+
+    /* 概览 */
+    .overview-text {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      padding: clamp(1.1rem, 2.4vw, 1.7rem);
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      line-height: 1.85;
+      box-shadow: var(--shadow-s);
+    }
+
+    .overview-text strong {
+      color: var(--ink);
+    }
+
+    .overview-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 0.8rem;
+      margin-top: 1.2rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .overview-stats div {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .overview-stats span {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      color: var(--accent-deep);
+      line-height: 1.2;
+    }
+
+    /* 精选卡片 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-s);
+      transition: transform 0.2s, box-shadow 0.2s;
+      min-width: 0;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-m);
+    }
+
+    .card-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--surface-alt);
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card-media .type-tag {
+      position: absolute;
+      top: 0.6rem;
+      left: 0.6rem;
+      background: rgba(30, 27, 24, 0.72);
+      backdrop-filter: blur(4px);
+      color: #f5efe6;
+      font-size: 0.66rem;
+      letter-spacing: 0.06em;
+      padding: 0.18rem 0.55rem;
+      border-radius: 99px;
+    }
+
+    .card-body {
+      padding: 0.85rem 0.9rem 0.95rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      flex: 1;
+    }
+
+    .card-body h3 {
+      font-size: 0.98rem;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .card-body .desc {
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      line-height: 1.6;
+      margin: 0;
+      flex: 1;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+    }
+
+    .tag {
+      font-size: 0.68rem;
+      color: var(--accent-deep);
+      background: var(--accent-soft);
+      padding: 0.12rem 0.5rem;
+      border-radius: 99px;
+      white-space: nowrap;
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.7rem;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      padding-top: 0.55rem;
+      margin-top: 0.15rem;
+    }
+
+    .card-meta .hot {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* 动态列表 */
+    .update-list {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      overflow: hidden;
+      background: var(--surface);
+      box-shadow: var(--shadow-s);
+    }
+
+    .update-item {
+      display: grid;
+      grid-template-columns: 62px minmax(0, 1fr) auto;
+      gap: 0.9rem;
+      align-items: center;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.85rem;
+    }
+
+    .update-item:last-child {
+      border-bottom: none;
+    }
+
+    .update-item .date {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .update-item .title {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .update-item .title:hover {
+      color: var(--accent-deep);
+    }
+
+    .update-item .summary {
+      font-size: 0.78rem;
+      color: var(--muted);
+      display: block;
+      font-weight: 400;
+      margin-top: 0.05rem;
+    }
+
+    .update-item .pill {
+      font-size: 0.68rem;
+      background: var(--surface-alt);
+      color: var(--ink-soft);
+      padding: 0.18rem 0.55rem;
+      border-radius: 99px;
+      white-space: nowrap;
+    }
+
+    /* 分类入口 */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 0.7rem;
+    }
+
+    .cat-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      padding: 0.8rem 0.9rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-s);
+      font-size: 0.85rem;
+      transition: border-color 0.18s, background 0.18s;
+    }
+
+    .cat-card:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .cat-card strong {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+    }
+
+    .cat-card span {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    /* 深度解析 */
+    .deep-dive {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      padding: clamp(1.2rem, 3vw, 2rem);
+      box-shadow: var(--shadow-s);
+    }
+
+    .deep-dive h3 {
+      margin-top: 1.6rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid var(--line);
+      color: var(--accent-deep);
+    }
+
+    .deep-dive h3:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+
+    .deep-dive p,
+    .deep-dive li {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      line-height: 1.8;
+    }
+
+    .deep-dive ul {
+      list-style: disc;
+      padding-left: 1.3em;
+      margin-bottom: 1rem;
+    }
+
+    .deep-dive ul li {
+      margin-bottom: 0.35rem;
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      margin: 1rem 0 1.4rem;
+    }
+
+    .compare-table th,
+    .compare-table td {
+      text-align: left;
+      padding: 0.55rem 0.7rem;
+      border: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    .compare-table th {
+      background: var(--surface-alt);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .compare-table td {
+      color: var(--ink-soft);
+    }
+
+    /* 体验指南 */
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 42px minmax(0, 1fr);
+      gap: 0.9rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      padding: 0.95rem 1.05rem;
+      box-shadow: var(--shadow-s);
+    }
+
+    .step .num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--accent-soft);
+      color: var(--accent-deep);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .step h3 {
+      font-size: 0.95rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .step p {
+      font-size: 0.83rem;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    /* FAQ */
+    .faq {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .faq details {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-s);
+      padding: 0.7rem 1rem;
+      box-shadow: var(--shadow-s);
+    }
+
+    .faq details[open] {
+      border-color: var(--accent);
+    }
+
+    .faq summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.9rem;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .faq summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq summary::after {
+      content: "+";
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: var(--accent);
+      flex: none;
+    }
+
+    .faq details[open] summary::after {
+      content: "–";
+    }
+
+    .faq details p {
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      margin: 0.55rem 0 0.1rem;
+      line-height: 1.8;
+    }
+
+    /* 评论 */
+    .comments-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.8rem;
+    }
+
+    .comment {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      padding: 0.8rem 0.9rem;
+      font-size: 0.82rem;
+      line-height: 1.65;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .comment .who {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .comment .avatar {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent-soft), var(--gold));
+      display: grid;
+      place-items: center;
+      font-size: 0.66rem;
+      font-weight: 700;
+      color: var(--accent-deep);
+      flex: none;
+    }
+
+    .comment p {
+      margin: 0;
+      color: var(--ink-soft);
+    }
+
+    /* 相关资讯 */
+    .news-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .news-item {
+      display: grid;
+      grid-template-columns: 96px minmax(0, 1fr);
+      gap: 0.9rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-m);
+      overflow: hidden;
+      box-shadow: var(--shadow-s);
+      align-items: stretch;
+    }
+
+    .news-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      min-height: 78px;
+    }
+
+    .news-item .news-body {
+      padding: 0.65rem 0.9rem 0.7rem 0;
+    }
+
+    .news-item h3 {
+      font-size: 0.9rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .news-item time {
+      font-size: 0.7rem;
+      color: var(--accent-deep);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .news-item p {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    /* 相关推荐 */
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tag-cloud a {
+      font-size: 0.8rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 99px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      color: var(--ink-soft);
+      transition: all 0.16s;
+    }
+
+    .tag-cloud a:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* 榜单 */
+    .rank-list {
+      counter-reset: rank;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .rank-list li {
+      counter-increment: rank;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      padding: 0.55rem 0.7rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-s);
+      font-size: 0.84rem;
+    }
+
+    .rank-list li::before {
+      content: counter(rank);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--muted);
+      width: 1.4em;
+      text-align: center;
+      flex: none;
+    }
+
+    .rank-list li:nth-child(1)::before {
+      color: var(--gold);
+    }
+
+    .rank-list li:nth-child(2)::before {
+      color: var(--accent);
+    }
+
+    .rank-list li:nth-child(3)::before {
+      color: var(--accent-deep);
+    }
+
+    .rank-list .r-meta {
+      margin-left: auto;
+      font-size: 0.7rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* 无结果提示 */
+    .no-result {
+      padding: 1.2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      border: 1px dashed var(--line);
+      border-radius: var(--radius-s);
+      display: none;
+    }
+
+    .no-result.show {
+      display: block;
+    }
+
+    /* 页脚 */
+    .site-footer {
+      background: #24201c;
+      color: #cfc7bd;
+      border-top: 1px solid #3a342e;
+      margin-top: 1rem;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+      gap: 2rem;
+      padding: 2.6rem 0 2rem;
+      border-bottom: 1px solid #3a342e;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #f3ece2;
+      margin-bottom: 0.7rem;
+    }
+
+    .footer-brand svg {
+      width: 26px;
+      height: 26px;
+    }
+
+    .footer-top p {
+      font-size: 0.82rem;
+      line-height: 1.7;
+      color: #a59c92;
+      max-width: 30em;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #8d8378;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    .footer-col a {
+      display: block;
+      font-size: 0.82rem;
+      color: #cfc7bd;
+      padding: 0.2rem 0;
+      transition: color 0.16s;
+    }
+
+    .footer-col a:hover {
+      color: #f0b9a3;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.8rem;
+      padding: 1.1rem 0 1.6rem;
+      font-size: 0.74rem;
+      color: #8d8378;
+    }
+
+    .footer-bottom a {
+      color: #b8afa4;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* 响应式 */
+    @media (max-width: 1100px) {
+      .layout {
+        grid-template-columns: 160px minmax(0, 1fr);
+      }
+
+      .side-col {
+        display: contents;
+      }
+
+      .side-col .panel {
+        grid-column: 1 / -1;
+      }
+
+      .side-col {
+        position: static;
+      }
+
+      .channel-col {
+        position: static;
+      }
+
+      .side-col .panel {
+        order: 10;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .hero .wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-visual {
+        aspect-ratio: 16 / 8.5;
+        max-height: 320px;
+      }
+
+      .main-nav {
+        display: none;
+      }
+
+      .layout {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .channel-col {
+        position: static;
+        order: -1;
+      }
+
+      .channel-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+      }
+
+      .channel-list a {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        padding: 0.35rem 0.7rem;
+        font-size: 0.8rem;
+      }
+
+      .channel-note {
+        display: none;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 740px) {
+      body {
+        font-size: 14px;
+      }
+
+      .header-tools .search-box {
+        display: none;
+      }
+
+      .hero .wrap {
+        padding-top: 1.8rem;
+        padding-bottom: 2rem;
+      }
+
+      .hero-visual {
+        aspect-ratio: 4 / 3;
+        max-height: 260px;
+      }
+
+      .update-item {
+        grid-template-columns: 54px minmax(0, 1fr);
+        gap: 0.6rem;
+        padding: 0.65rem 0.8rem;
+      }
+
+      .update-item .pill {
+        display: none;
+      }
+
+      .news-item {
+        grid-template-columns: 76px minmax(0, 1fr);
+      }
+
+      .news-item .news-body {
+        padding: 0.55rem 0.7rem 0.6rem 0;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+        gap: 1.4rem;
+      }
+
+      .card-grid {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      }
+
+      .comments-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .step {
+        grid-template-columns: 34px minmax(0, 1fr);
+        padding: 0.8rem;
+      }
+
+      .step .num {
+        width: 30px;
+        height: 30px;
+        font-size: 0.85rem;
+      }
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <!-- 吸顶公告条 -->
+  <div class="announce" role="note" aria-label="站点公告">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="ticker">本周新增 9 部写真风格电影档案 · 《侧脸与海风》4K 修复版 11 月 24 日上线 · 冬季「逆光人像」专题已开启</span>
+      <a href="#latest">查看全部更新</a>
+    </div>
+  </div>
+
+  <!-- 吸顶页头 -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/#top" aria-label="日系写真电影首页">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="7" width="28" height="18" rx="4" stroke="#b4553a" stroke-width="2"/>
+          <circle cx="16" cy="16" r="5.2" stroke="#b4553a" stroke-width="2"/>
+          <path d="M11 7l1.6-2.4h6.8L21 7" stroke="#b4553a" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="16" cy="16" r="1.7" fill="#c8a062"/>
+        </svg>
+        <span>日系写真电影</span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#overview">领域概览</a>
+        <a href="#picks">精选作品</a>
+        <a href="#latest">最新更新</a>
+        <a href="#categories">分类</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观影路径</a>
+        <a href="#faq">问答</a>
+        <a href="#comments">评论</a>
+        <a href="#news">资讯</a>
+      </nav>
+
+      <div class="header-tools">
+        <form class="search-box" role="search" id="searchForm">
+          <label class="visually-hidden" for="searchInput">搜索影片或标签</label>
+          <input id="searchInput" type="search" placeholder="搜索影片 / 标签" autocomplete="off">
+          <button type="submit" aria-label="搜索">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="M20 20l-3.6-3.6"/>
+            </svg>
+          </button>
+        </form>
+        <a class="btn btn-ghost" href="#guide">新手入门</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 首屏 -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-content">
+          <span class="hero-eyebrow">Filmic Photography · 光影档案</span>
+          <h1 id="hero-title">日系写真电影</h1>
+          <p class="lead">以胶片质感、低饱和色调与自然光叙事为核心的影像作品集合。收录从《海街日记》式生活流到《花与爱丽丝》式青春写真的完整谱系，按导演、摄影风格与情绪类型整理成可检索的观看地图。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#picks">浏览精选作品</a>
+            <a class="btn btn-ghost" href="#deep">阅读风格解析</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://picsum.photos/seed/riji-photo-hero01/800/620" width="800" height="620" alt="日系写真电影《侧脸与海风》海边逆光场景" fetchpriority="high">
+          <div class="caption">
+            <div>
+              <strong>侧脸与海风</strong>
+              <span>4K 修复版 · 导演剪辑</span>
+            </div>
+            <span class="badge">本周热映</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三栏主体 -->
+    <div class="wrap layout">
+
+      <!-- 左频道索引 -->
+      <aside class="channel-col" aria-labelledby="channel-title">
+        <h2 id="channel-title">频道索引</h2>
+        <nav class="channel-list" aria-label="频道导航">
+          <a href="#picks">生活流写真 <span class="count">24</span></a>
+          <a href="#picks">青春物语 <span class="count">31</span></a>
+          <a href="#picks">胶片质感 <span class="count">18</span></a>
+          <a href="#picks">自然光叙事 <span class="count">27</span></a>
+          <a href="#picks">都市独白 <span class="count">15</span></a>
+          <a href="#picks">家庭纪事 <span class="count">12</span></a>
+          <a href="#picks">旅行写真 <span class="count">21</span></a>
+          <a href="#picks">实验影像 <span class="count">9</span></a>
+          <a href="#picks">文学改编 <span class="count">14</span></a>
+        </nav>
+        <div class="channel-note">
+          <strong>本周策展</strong>
+          逆光人像专题：从《海街日记》到《你的鸟儿会唱歌》，观察自然光在日系写真电影中的不同用法。
+        </div>
+      </aside>
+
+      <!-- 中主内容 -->
+      <div class="main-col">
+
+        <!-- 1 主题领域概览 -->
+        <section class="section" id="overview" aria-labelledby="overview-title">
+          <div class="section-head">
+            <h2 id="overview-title">领域概览</h2>
+          </div>
+          <div class="overview-text">
+            <p><strong>日系写真电影</strong>并非严格意义上的类型片，而是一种以摄影美学为优先的创作取向。它通常表现为低饱和或偏青绿的色调、大量自然光与逆光镜头、固定机位或缓慢横移的运镜，以及围绕日常细节展开的叙事。从是枝裕和的家庭纪事，到岩井俊二的青春物语，再到滨口龙介对日常对话的捕捉，都可以归入这一宽泛谱系。</p>
+            <p>按内容方向可以拆成几个可检索的类别：<strong>生活流写真</strong>强调四季与食物；<strong>青春物语</strong>聚焦校园与成长；<strong>胶片质感</strong>追求颗粒与宽容度；<strong>自然光叙事</strong>依赖窗边、海面与黄昏；<strong>都市独白</strong>则以夜间街景和室内静物为主。近年还出现了将写真集翻拍为短片的实验形式，以及以胶片扫描质感为卖点的独立制作。</p>
+            <p>对观看者来说，判断一部作品是否属于这个谱系，最直接的方式是看摄影指导的履历和预告片中的光线处理。当前值得关注的具体条目包括 4K 修复的《侧脸与海风》、新上线的《夏日胶片未冲洗》以及合集《窗边的 12 个瞬间》。</p>
+            <div class="overview-stats">
+              <div><span>148</span>部收录作品</div>
+              <div><span>9</span>个内容频道</div>
+              <div><span>11月</span>新增 9 部</div>
+              <div><span>4K</span>修复档案 6 部</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2 精选内容推荐 -->
+        <section class="section" id="picks" aria-labelledby="picks-title">
+          <div class="section-head">
+            <h2 id="picks-title">精选作品推荐</h2>
+            <a class="more" href="#categories">按分类筛选 →</a>
+          </div>
+          <p class="section-lead">从生活流到实验影像，以下 8 部作品覆盖不同摄影取向，每张卡片标注类型与可搜索标签。</p>
+          <div class="card-grid" id="pickGrid">
+            <article class="card" data-search="侧脸与海风 胶片质感 自然光 海边 逆光">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/riji-photo-ce01/400/300" width="400" height="300" alt="《侧脸与海风》海边逆光剧照" loading="lazy">
+                <span class="type-tag">胶片质感</span>
+              </div>
+              <div class="card-body">
+                <h3>侧脸与海风</h3>
+                <p class="desc">以镰仓海岸为舞台，全片 70% 为自然光拍摄，4K 修复后颗粒更清晰。适合观察逆光下人脸轮廓的处理方式。</p>
+                <div class="tag-row">
+                  <span class="tag">海边逆光</span>
+                  <span class="tag">镰仓</span>
+                  <span class="tag">青春</span>
+                </div>
+                <div class="card-meta"><span>评分 8.6</span><span class="hot">热度 9.2k</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-search="夏日胶片未冲洗 生活流 校园 胶片 夏天">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/riji-photo-natsu02/400/300" width="400" height="300" alt="《夏日胶片未冲洗》校园走廊场景" loading="lazy">
+                <span class="type-tag">生活流写真</span>
+              </div>
+              <div class="card-body">
+                <h3>夏日胶片未冲洗</h3>
+                <p class="desc">用未冲洗胶片的悬念串联三个校园暑假片段。色彩偏青绿，室内戏几乎全部依赖窗光。</p>
+                <div class="tag-row">
+                  <span class="tag">校园</span>
+                  <span class="tag">暑假</span>
+                  <span class="tag">青绿色调</span>
+                </div>
+                <div class="card-meta"><span>评分 8.1</span><span class="hot">热度 7.8k</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-search="窗边的十二个瞬间 实验影像 固定机位 室内 静物">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/riji-photo-mado03/400/300" width="400" height="300" alt="《窗边的十二个瞬间》室内窗光静物" loading="lazy">
+                <span class="type-tag">实验影像</span>
+              </div>
+              <div class="card-body">
+                <h3>窗边的十二个瞬间</h3>
+                <p class="desc">12 个固定机位长镜头，记录同一扇窗在四季中的光线变化，适合作为自然光研究的视觉样本。</p>
+                <div class="tag-row">
+                  <span class="tag">固定机位</span>
+                  <span class="tag">四季光线</span>
+                  <span class="tag">静物</span>
+                </div>
+                <div class="card-meta"><span>评分 8.9</span><span class="hot">热度 6.4k</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-search="夜行电车 都市独白 夜景 电车 低饱和">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/riji-photo-yoru04/400/300" width="400" height="300" alt="《夜行电车》夜间电车车厢内景" loading="lazy">
+                <span class="type-tag">都市独白</span>
+              </div>
+              <div class="card-body">
+                <h3>夜行电车</h3>
+                <p class="desc">全片在末班电车上完成拍摄，低饱和夜景与霓虹反光形成对照。对白极少，依靠环境音推进。</p>
+                <div class="tag-row">
+                  <span class="tag">末班电车</span>
+                  <span class="tag">夜景</span>
+                  <span class="tag">低饱和</span>
+                </div>
+                <div class="card-meta"><span>评分 8.3</span><span class="hot">热度 8.9k</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-search="庭院里的四季 家庭纪事 庭院 食物 生活流">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/riji-photo-niwa05/400/300" width="400" height="300" alt="《庭院里的四季》庭院餐桌与食物" loading="lazy">
+                <span class="type-tag">家庭纪事</span>
+              </div>
+              <div class="card-body">
+                <h3>庭院里的四季</h3>
+                <p class="desc">以一座老宅庭院为轴，记录三代人一年中的饮食与节庆。食物特写使用柔光，避免高反差。</p>
+                <div class="tag-row">
+                  <span class="tag">庭院</span>
+                  <span class="tag">食物写真</span>
+                  <span class="tag">节庆</span>
+                </div>
+                <div class="card-meta"><span>评分 8.7</span><span class="hot">热度 7.1k</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-search="向北的慢车 旅行写真 铁路 北国 雪景">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/riji-photo-kita06/400/300" width="400" height="300" alt="《向北的慢车》雪国铁路沿线风景" loading="lazy">
+                <span class="type-tag">旅行写真</span>
+              </div>
+              <div class="card-body">
+                <h3>向北的慢车</h3>
+                <p class="desc">沿地方铁路线拍摄的公路电影变体，雪景与车厢内景交替。适合研究低温环境下的曝光控制。</p>
+                <div class="tag-row">
+                  <span class="tag">雪景</span>
+                  <span class="tag">铁路</span>
+                  <span class="tag">慢节奏</span>
+                </div>
+                <div class="card-meta"><span>评分 8.0</span><span class="hot">热度 5.6k</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-search="柠檬色的信 青春物语 校园 书信 暖调">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/riji-photo-lemon07/400/300" width="400" height="300" alt="《柠檬色的信》校园书信与暖色调" loading="lazy">
+                <span class="type-tag">青春物语</span>
+              </div>
+              <div class="card-body">
+                <h3>柠檬色的信</h3>
+                <p class="desc">以书信为线索的校园故事，整体色调偏暖黄，与常见的青绿日系形成差异。适合做色彩对比研究。</p>
+                <div class="tag-row">
+                  <span class="tag">书信</span>
+                  <span class="tag">暖黄色调</span>
+                  <span class="tag">校园</span>
+                </div>
+                <div class="card-meta"><span>评分 7.9</span><span class="hot">热度 6.9k</span></div>
+              </div>
+            </article>
+
+            <article class="card" data-search="静物与猫 实验影像 静物 猫 室内光">
+              <div class="card-media">
+                <img src="https://picsum.photos/seed/riji-photo-neko08/400/300" width="400" height="300" alt="《静物与猫》室内窗边的猫与静物" loading="lazy">
+                <span class="type-tag">实验影像</span>
+              </div>
+              <div class="card-body">
+                <h3>静物与猫</h3>
+                <p class="desc">全片无对白，以猫的移动引导镜头，记录一个下午的室内光线。适合作为写真集式影像入门。</p>
+                <div class="tag-row">
+                  <span class="tag">无对白</span>
+                  <span class="tag">室内光</span>
+                  <span class="tag">猫</span>
+                </div>
+                <div class="card-meta"><span>评分 8.4</span><span class="hot">热度 5.2k</span></div>
+              </div>
+            </article>
+          </div>
+          <div class="no-result" id="noResult">没有找到匹配的影片或标签，试试「胶片」「海边」「校园」等关键词。</div>
+        </section>
+
+        <!-- 3 最新更新 -->
+        <section class="section" id="latest" aria-labelledby="latest-title">
+          <div class="section-head">
+            <h2 id="latest-title">最新更新与动态</h2>
+          </div>
+          <ul class="update-list">
+            <li class="update-item">
+              <span class="date">11-25</span>
+              <div><a class="title" href="#picks">《侧脸与海风》4K 修复版上线</a><span class="summary">新增 HDR 版本与导演评论音轨，海岸逆光场景细节提升明显。</span></div>
+              <span class="pill">已上线</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-24</span>
+              <div><a class="title" href="#picks">《夏日胶片未冲洗》第 3 集更新</a><span class="summary">校园暑假线进入第二周，新增两段窗光长镜头。</span></div>
+              <span class="pill">更新</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-23</span>
+              <div><a class="title" href="#deep">「逆光人像」专题策展上线</a><span class="summary">收录 12 部作品中的逆光镜头对比，含《海街日记》与《你的鸟儿会唱歌》。</span></div>
+              <span class="pill">专题</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-21</span>
+              <div><a class="title" href="#picks">《窗边的十二个瞬间》冬季篇解封</a><span class="summary">此前仅限线下放映的冬季章节，现开放完整高清版本。</span></div>
+              <span class="pill">解封</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-19</span>
+              <div><a class="title" href="#news">胶片扫描工作坊直播回放</a><span class="summary">话题聚焦 35mm 扫描色彩还原，回放时长 86 分钟。</span></div>
+              <span class="pill">回放</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-17</span>
+              <div><a class="title" href="#picks">《夜行电车》新增英文字幕</a><span class="summary">字幕基于对白空白期环境音标注，适合非日语观众。</span></div>
+              <span class="pill">新增</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-15</span>
+              <div><a class="title" href="#picks">《庭院里的四季》秋季篇上线</a><span class="summary">新增 4 段食物特写，柔光布光方式附摄影笔记。</span></div>
+              <span class="pill">上线</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-12</span>
+              <div><a class="title" href="#categories">分类页新增「文学改编」频道</a><span class="summary">收录 14 部改编自短篇小说的写真风格作品。</span></div>
+              <span class="pill">频道</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-08</span>
+              <div><a class="title" href="#picks">《向北的慢车》雪景幕后花絮</a><span class="summary">曝光补偿与白平衡设置首次公开，含 6 张工作照。</span></div>
+              <span class="pill">花絮</span>
+            </li>
+            <li class="update-item">
+              <span class="date">11-03</span>
+              <div><a class="title" href="#comments">「最想重温的窗边镜头」投票结果</a><span class="summary">《静物与猫》以 31% 得票率居首，共 2,140 人参与。</span></div>
+              <span class="pill">社区</span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 4 分类入口 -->
+        <section class="section" id="categories" aria-labelledby="categories-title">
+          <div class="section-head">
+            <h2 id="categories-title">分类入口</h2>
+          </div>
+          <p class="section-lead">按摄影取向与叙事类型划分，点击进入对应频道查看条目列表。</p>
+          <div class="cat-grid">
+            <a class="cat-card" href="#picks"><strong>生活流写真</strong><span>四季、食物与日常</span></a>
+            <a class="cat-card" href="#picks"><strong>青春物语</strong><span>校园、成长与书信</span></a>
+            <a class="cat-card" href="#picks"><strong>胶片质感</strong><span>颗粒、宽容度与修复</span></a>
+            <a class="cat-card" href="#picks"><strong>自然光叙事</strong><span>窗边、海面与黄昏</span></a>
+            <a class="cat-card" href="#picks"><strong>都市独白</strong><span>夜景、电车与室内</span></a>
+            <a class="cat-card" href="#picks"><strong>家庭纪事</strong><span>庭院、餐桌与三代人</span></a>
+            <a class="cat-card" href="#picks"><strong>旅行写真</strong><span>铁路、雪景与公路</span></a>
+            <a class="cat-card" href="#picks"><strong>文学改编</strong><span>短篇小说与影像化</span></a>
+          </div>
+        </section>
+
+        <!-- 5 深度解析 -->
+        <section class="section" id="deep" aria-labelledby="deep-title">
+          <div class="section-head">
+            <h2 id="deep-title">深度解析：从胶片质感到自然光叙事</h2>
+          </div>
+          <article class="deep-dive">
+            <p>日系写真电影的辨识度，很大程度上来自摄影层面的统一选择。理解这些选择，比记住片名更能帮助判断一部作品是否值得投入时间。以下从色彩、光线、机位与叙事节奏四个维度展开，并给出具体条目作为参照。</p>
+
+            <h3>一、色彩取向：青绿低饱和与暖黄胶片感的分野</h3>
+            <p>常见的日系影像色彩并非只有一种。第一类是<strong>青绿低饱和</strong>，以《夏日胶片未冲洗》和《夜行电车》为代表，画面整体偏冷，阴影带青，高光不溢出。第二类是<strong>暖黄胶片感</strong>，如《柠檬色的信》和《庭院里的四季》，白平衡偏暖，肤色带黄，颗粒更明显。第三类是<strong>中性修复感</strong>，以 4K 修复后的《侧脸与海风》为代表，尽量还原拍摄时的宽容度。</p>
+            <ul>
+              <li>青绿低饱和适合夜景、雨天与室内静物，能压低视觉刺激。</li>
+              <li>暖黄胶片感适合食物、家庭与回忆叙事，情绪更柔和。</li>
+              <li>中性修复感适合研究原始布光，但需要显示设备支持 HDR。</li>
+            </ul>
+
+            <h3>二、光线处理：逆光、窗光与柔光的三种用法</h3>
+            <p>光线是这类作品最值得细看的部分。逆光多用于人物轮廓，如《侧脸与海风》中海岸线的多个长镜头；窗光用于室内叙事，如《窗边的十二个瞬间》中固定机位记录的光线移动；柔光则常见于食物与静物特写，如《庭院里的四季》的餐桌段落。</p>
+            <table class="compare-table">
+              <thead>
+                <tr><th>光线类型</th><th>典型条目</th><th>观看要点</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>海边逆光</td><td>《侧脸与海风》</td><td>注意人脸与背景的曝光差，修复版保留了高光细节</td></tr>
+                <tr><td>固定窗光</td><td>《窗边的十二个瞬间》</td><td>观察同一机位在四季中的色温变化</td></tr>
+                <tr><td>柔光食物</td><td>《庭院里的四季》</td><td>看阴影边缘是否柔和，判断柔光布尺寸</td></tr>
+                <tr><td>夜景霓虹</td><td>《夜行电车》</td><td>注意车厢内外的色温混用与反光控制</td></tr>
+              </tbody>
+            </table>
+
+            <h3>三、机位与运镜：固定机位为何更常见</h3>
+            <p>相比商业电影，日系写真电影更常使用固定机位或缓慢横移。原因在于这类作品优先呈现光线与空间本身，而非用运动制造刺激。《窗边的十二个瞬间》全片 12 个固定长镜头，《静物与猫》则由猫的移动引导镜头，摄影机几乎不动。观看时可以留意：当机位固定时，画面内的光线变化和人物进出就成为主要叙事手段。</p>
+
+            <h3>四、叙事节奏：留白与日常细节的权重</h3>
+            <p>这类作品的节奏普遍偏慢，但慢不等于没有结构。常见结构是以季节或一日时间为轴，如《庭院里的四季》按节庆推进，《夜行电车》按末班车沿线站点推进。判断节奏是否有效，可以看每个段落是否带来新的光线条件或空间信息，而不是单纯看时长。</p>
+            <ul>
+              <li>以季节为轴的作品，重点看同一空间在不同光线下的变化。</li>
+              <li>以一日为轴的作品，重点看色温从早到晚的过渡是否自然。</li>
+              <li>以人物移动为轴的作品，重点看镜头是否跟随情绪而非动作。</li>
+            </ul>
+
+            <h3>五、如何区分写真气质与普通文艺片</h3>
+            <p>并非所有低饱和文艺片都属于日系写真电影。一个实用的判断标准是：摄影是否优先于情节。如果影片中有大量可独立成帧的静物、空镜或人物侧脸，且这些画面承担情绪推进作用，就更接近写真取向。反之，若镜头主要服务于对白和事件，则更接近常规文艺片。</p>
+          </article>
+        </section>
+
+        <!-- 6 体验指南 -->
+        <section class="section" id="guide" aria-labelledby="guide-title">
+          <div class="section-head">
+            <h2 id="guide-title">体验指南：按什么顺序看</h2>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <span class="num">1</span>
+              <div>
+                <h3>先看《静物与猫》建立光线敏感度</h3>
+                <p>无对白、单场景，适合第一次接触日系写真电影的人。看完能快速理解固定机位与室内光的配合方式。</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="num">2</span>
+              <div>
+                <h3>再看《窗边的十二个瞬间》理解四季光线</h3>
+                <p>同一扇窗在四季中的变化，是判断自然光叙事最直接的样本。建议按春、夏、秋、冬顺序观看。</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="num">3</span>
+              <div>
+                <h3>然后进入《侧脸与海风》看逆光处理</h3>
+                <p>4K 修复版保留了高光细节，适合暂停观察人脸轮廓与海面反光的关系。</p>
+              </div>
+            </div>
+            <div class="step">
+              <span class="num">4</span>
+              <div>
+                <h3>最后按类型分支：家庭、青春或都市</h3>
+                <p>如果偏好食物与家庭，选《庭院里的四季》；偏好校园，选《夏日胶片未冲洗》；偏好夜景，选《夜行电车》。</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7 FAQ -->
+        <section class="section" id="faq" aria-labelledby="faq-title">
+          <div class="section-head">
+            <h2 id="faq-title">常见问答</h2>
+          </div>
+          <div class="faq">
+            <details>
+              <summary>日系写真电影一般多久更新一次？</summary>
+              <p>没有固定周期。独立制作和实验影像往往按季度或半年更新，修复版和合集则集中在年末。以本站收录为例，11 月新增 9 部，主要集中在修复与专题策展。</p>
+            </details>
+            <details>
+              <summary>《侧脸与海风》和《夏日胶片未冲洗》有什么区别？</summary>
+              <p>前者是胶片质感修复向，强调逆光与海岸线；后者是生活流校园向，色调偏青绿，叙事按暑假推进。两者在光线类型和叙事轴上差异明显。</p>
+            </details>
+            <details>
+              <summary>第一次接触日系写真电影，从哪部开始看比较好？</summary>
+              <p>建议从《静物与猫》或《窗边的十二个瞬间》开始。两者都是单场景、低对白，容易观察光线变化，不会因情节复杂分散注意力。</p>
+            </details>
+            <details>
+              <summary>这类作品的评判标准通常是什么？</summary>
+              <p>主要看三点：光线是否有层次、色彩是否统一、机位选择是否服务于情绪。其次看叙事轴是否清晰，比如按季节还是一日时间推进。</p>
+            </details>
+            <details>
+              <summary>胶片质感和低饱和是同一件事吗？</summary>
+              <p>不是。胶片质感强调颗粒与宽容度，低饱和是色彩处理。部分作品同时具备两者，如《夜行电车》；也有只保留胶片颗粒但色彩偏暖的作品，如《柠檬色的信》。</p>
+            </details>
+            <details>
+              <summary>没有日语基础能看懂吗？</summary>
+              <p>大部分作品对白较少，依靠光线与空间叙事，如《静物与猫》《窗边的十二个瞬间》。对白较多的《庭院里的四季》已提供中文字幕。</p>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8 用户评论 -->
+        <section class="section" id="comments" aria-labelledby="comments-title">
+          <div class="section-head">
+            <h2 id="comments-title">用户评论</h2>
+          </div>
+          <div class="comments-grid">
+            <div class="comment"><div class="who"><span class="avatar">海</span>海边拾光</div><p>《侧脸与海风》修复版的逆光细节真的不一样，人脸边缘不再死白。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">夏</span>夏日邮差</div><p>《夏日胶片未冲洗》第三集窗光那段，感觉摄影机几乎没动，但情绪一直在走。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">窗</span>窗边观察员</div><p>《窗边的十二个瞬间》冬季篇解封后第一时间看了，色温比预期更冷，很克制。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">夜</span>夜行乘客</div><p>《夜行电车》环境音设计很细，对白少反而更需要耳机。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">庭</span>庭院四季</div><p>食物特写柔光用得好，但有几段稍显重复，个人觉得秋季篇最完整。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">柠</span>柠檬信纸</div><p>《柠檬色的信》暖黄调在日系里算少见，和青绿对比着看更有意思。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">猫</span>静物与猫</div><p>无对白完全不影响，猫的走位就是镜头调度，这点很妙。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">北</span>向北慢车</div><p>雪景曝光控制很好，但节奏确实慢，建议分两次看完。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">胶</span>胶片未冲洗</div><p>分类页新增文学改编频道后，找改编作品方便多了。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">光</span>逆光练习生</div><p>深度解析里那张光线对照表很实用，直接拿去当拉片笔记了。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">慢</span>慢车旅客</div><p>《向北的慢车》雪景幕后花絮里的白平衡设置，比正片还有参考价值。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">评</span>评分中立派</div><p>整体收录不错，但实验影像分类条目偏少，希望多补一些短篇。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">四</span>四季食记</div><p>《庭院里的四季》秋季篇的食物特写，柔光布光笔记写得很清楚。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">电</span>电车末班</div><p>《夜行电车》新增英文字幕对非日语观众友好，环境音标注很用心。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">侧</span>侧脸收藏</div><p>修复版导演评论音轨值得单独听一遍，讲了很多自然光的取舍。</p></div>
+            <div class="comment"><div class="who"><span class="avatar">窗</span>窗光收集者</div><p>《窗边的十二个瞬间》四季顺序看确实比随机看更有感觉。</p></div>
+          </div>
+        </section>
+
+        <!-- 9 相关资讯 -->
+        <section class="section" id="news" aria-labelledby="news-title">
+          <div class="section-head">
+            <h2 id="news-title">相关资讯</h2>
+          </div>
+          <div class="news-list">
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/riji-news-fix01/600/400" width="600" height="400" alt="《侧脸与海风》4K修复版工作照" loading="lazy">
+              <div class="news-body">
+                <h3>《侧脸与海风》4K 修复版上线，逆光细节完整保留</h3>
+                <time datetime="2026-11-25">2026-11-25</time>
+                <p>修复团队采用原始底片扫描，HDR 版本重点处理海岸高光，避免逆光部位死白。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/riji-news-summer02/600/400" width="600" height="400" alt="《夏日胶片未冲洗》校园窗光场景" loading="lazy">
+              <div class="news-body">
+                <h3>《夏日胶片未冲洗》更新第三集，窗光长镜头成讨论焦点</h3>
+                <time datetime="2026-11-24">2026-11-24</time>
+                <p>第三集新增两段固定机位窗光镜头，社区围绕曝光策略展开讨论。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/riji-news-topic03/600/400" width="600" height="400" alt="逆光人像专题策展封面" loading="lazy">
+              <div class="news-body">
+                <h3>「逆光人像」专题策展上线，收录 12 部作品对比</h3>
+                <time datetime="2026-11-23">2026-11-23</time>
+                <p>专题以逆光镜头为线索，横向对比《海街日记》《你的鸟儿会唱歌》等作品的处理差异。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/riji-news-window04/600/400" width="600" height="400" alt="《窗边的十二个瞬间》冬季篇画面" loading="lazy">
+              <div class="news-body">
+                <h3>《窗边的十二个瞬间》冬季篇解封，开放高清版本</h3>
+                <time datetime="2026-11-21">2026-11-21</time>
+                <p>此前仅限线下放映的冬季章节，现可在站内观看完整版，含色温变化标注。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/riji-news-scan05/600/400" width="600" height="400" alt="胶片扫描工作坊直播画面" loading="lazy">
+              <div class="news-body">
+                <h3>胶片扫描工作坊直播回放：35mm 色彩还原讨论</h3>
+                <time datetime="2026-11-19">2026-11-19</time>
+                <p>回放时长 86 分钟，重点讨论扫描分辨率与色彩配置对最终观感的影响。</p>
+              </div>
+            </article>
+            <article class="news-item">
+              <img src="https://picsum.photos/seed/riji-news-vote06/600/400" width="600" height="400" alt="窗边镜头社区投票结果配图" loading="lazy">
+              <div class="news-body">
+                <h3>「最想重温的窗边镜头」投票结果公布</h3>
+                <time datetime="2026-11-03">2026-11-03</time>
+                <p>《静物与猫》以 31% 得票率居首，共 2,140 人参与，前五名均来自固定机位作品。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10 相关推荐 -->
+        <section class="section" id="related" aria-labelledby="related-title">
+          <div class="section-head">
+            <h2 id="related-title">相关推荐</h2>
+          </div>
+          <div class="tag-cloud">
+            <a href="#picks">海街日记式生活流</a>
+            <a href="#picks">花与爱丽丝式青春</a>
+            <a href="#picks">滨口龙介式对话</a>
+            <a href="#picks">胶片扫描修复</a>
+            <a href="#picks">窗边固定机位</a>
+            <a href="#picks">雪景曝光控制</a>
+            <a href="#picks">食物柔光特写</a>
+            <a href="#picks">末班电车夜景</a>
+          </div>
+        </section>
+
+        <!-- 11 补充板块：热门榜单 -->
+        <section class="section" id="ranking" aria-labelledby="ranking-title">
+          <div class="section-head">
+            <h2 id="ranking-title">本周热度榜单</h2>
+          </div>
+          <ol class="rank-list">
+            <li><a href="#picks">《侧脸与海风》4K 修复版</a><span class="r-meta">热度 9.2k</span></li>
+            <li><a href="#picks">《夜行电车》</a><span class="r-meta">热度 8.9k</span></li>
+            <li><a href="#picks">《夏日胶片未冲洗》第 3 集</a><span class="r-meta">热度 7.8k</span></li>
+            <li><a href="#picks">《庭院里的四季》秋季篇</a><span class="r-meta">热度 7.1k</span></li>
+            <li><a href="#picks">《柠檬色的信》</a><span class="r-meta">热度 6.9k</span></li>
+            <li><a href="#picks">《窗边的十二个瞬间》冬季篇</a><span class="r-meta">热度 6.4k</span></li>
+            <li><a href="#picks">《向北的慢车》</a><span class="r-meta">热度 5.6k</span></li>
+            <li><a href="#picks">《静物与猫》</a><span class="r-meta">热度 5.2k</span></li>
+          </ol>
+        </section>
+
+      </div>
+
+      <!-- 右辅助栏 -->
+      <aside class="side-col" aria-label="辅助信息">
+        <div class="panel">
+          <h3>更新流</h3>
+          <ul class="side-list update-stream">
+            <li><span class="idx">1</span><div><a href="#latest">《侧脸与海风》4K 修复版上线</a><time datetime="2026-11-25">今天 09:30</time></div></li>
+            <li><span class="idx">2</span><div><a href="#latest">《夏日胶片未冲洗》第 3 集更新</a><time datetime="2026-11-24">昨天 21:10</time></div></li>
+            <li><span class="idx">3</span><div><a href="#latest">「逆光人像」专题策展上线</a><time datetime="2026-11-23">11 月 23 日</time></div></li>
+            <li><span class="idx">4</span><div><a href="#latest">《窗边的十二个瞬间》冬季篇解封</a><time datetime="2026-11-21">11 月 21 日</time></div></li>
+            <li><span class="idx">5</span><div><a href="#latest">胶片扫描工作坊回放</a><time datetime="2026-11-19">11 月 19 日</time></div></li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>热门标签</h3>
+          <div class="tag-cloud">
+            <a href="#picks">海边逆光</a>
+            <a href="#picks">固定机位</a>
+            <a href="#picks">青绿色调</a>
+            <a href="#picks">暖黄胶片</a>
+            <a href="#picks">四季光线</a>
+            <a href="#picks">食物特写</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>策展人短评</h3>
+          <p style="font-size:0.82rem;color:var(--ink-soft);line-height:1.7;margin:0;">修复版不是简单拉高分辨率，它让原本被压暗的窗光重新可见。建议对照旧版看《侧脸与海风》的海岸段落。</p>
+          <p style="font-size:0.72rem;color:var(--muted);margin:0.6rem 0 0;">— 本站策展组</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- 页尾 -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">
+            <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="2" y="7" width="28" height="18" rx="4" stroke="#c8a062" stroke-width="2"/>
+              <circle cx="16" cy="16" r="5.2" stroke="#c8a062" stroke-width="2"/>
+              <path d="M11 7l1.6-2.4h6.8L21 7" stroke="#c8a062" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="16" cy="16" r="1.7" fill="#b4553a"/>
+            </svg>
+            <span>日系写真电影</span>
+          </div>
+          <p>以胶片质感、自然光与日常叙事为核心的影像档案站。按导演、摄影风格与情绪类型整理 148 部收录作品，每周更新修复动态与策展专题。</p>
+        </div>
+        <div class="footer-col">
+          <h4>内容频道</h4>
+          <a href="#picks">生活流写真</a>
+          <a href="#picks">青春物语</a>
+          <a href="#picks">胶片质感</a>
+          <a href="#picks">自然光叙事</a>
+          <a href="#picks">都市独白</a>
+        </div>
+        <div class="footer-col">
+          <h4>深度内容</h4>
+          <a href="#deep">风格解析</a>
+          <a href="#guide">观影路径</a>
+          <a href="#faq">常见问答</a>
+          <a href="#comments">用户评论</a>
+          <a href="#news">相关资讯</a>
+        </div>
+        <div class="footer-col">
+          <h4>社区与榜单</h4>
+          <a href="#ranking">本周热度榜</a>
+          <a href="#latest">最新更新</a>
+          <a href="#related">相关推荐</a>
+          <a href="#categories">分类索引</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 日系写真电影 · 内容为策展示例，条目信息以实际作品为准</span>
+        <span>数据说明：评分与热度为站内示例数值，更新于 2026-11-25</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById('searchForm');
+      var input = document.getElementById('searchInput');
+      var grid = document.getElementById('pickGrid');
+      var noResult = document.getElementById('noResult');
+
+      if (!form || !input || !grid) return;
+
+      var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+      function applyFilter() {
+        var q = input.value.trim().toLowerCase();
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var haystack = (card.getAttribute('data-search') || '') + ' ' +
+            (card.textContent || '').toLowerCase();
+          var match = !q || haystack.indexOf(q) !== -1;
+          card.style.display = match ? '' : 'none';
+          if (match) visible++;
+        });
+
+        if (noResult) {
+          noResult.classList.toggle('show', visible === 0);
+        }
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        applyFilter();
+        var picks = document.getElementById('picks');
+        if (picks) {
+          picks.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+
+      input.addEventListener('input', applyFilter);
+    })();
+  </script>
+</body>
+                                     </html>
